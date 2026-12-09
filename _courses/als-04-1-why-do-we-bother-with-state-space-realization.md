@@ -4,12 +4,6 @@ collection: courses
 permalink: /courses/applied-linear-systems/04-1-why-do-we-bother-with-state-space-realization/
 ---
 
-That is a very insightful way to frame it. You've hit on the core "engineering" reason why we bother with state-space realizations in the first place. While transfer functions are great for intuition in the frequency domain, state-space is where the heavy lifting happens for complex systems.
-
-Here is a breakdown of why your assessment is spot on:
-
----
-
 ### 1. The Shift to Linear Algebra
 
 At its heart, a state-space realization takes a $n^{th}$-order differential equation and decomposes it into a system of $n$ first-order differential equations. This allows us to move from the world of calculus into the world of **linear algebra**.
