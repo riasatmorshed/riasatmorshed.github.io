@@ -1,0 +1,92 @@
+/* ==========================================================================
+   AUBERGINE STYLE
+   Colored header and footer, orange accents and aubergine headings.
+   Only active when site_theme is "aubergine" (see assets/css/main.scss).
+   ========================================================================== */
+
+/* Header bar */
+.masthead {
+  background: var(--global-masthead-bg-color);
+
+  &::after {
+    background: transparent;
+  }
+}
+
+.greedy-nav {
+  background: var(--global-masthead-bg-color);
+
+  button {
+    background-color: var(--global-masthead-bg-color);
+    color: var(--global-masthead-link-color);
+  }
+
+  .visible-links {
+    .masthead__menu-item {
+      background-color: transparent;
+    }
+
+    a:before {
+      background: var(--global-base-color);
+    }
+  }
+
+  /* the overflow dropdown keeps a light background, so use body text colors */
+  .hidden-links {
+    a {
+      color: var(--global-text-color);
+
+      &:hover {
+        color: var(--global-link-color);
+      }
+    }
+  }
+}
+
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  color: var(--global-masthead-link-color-hover);
+  border-bottom-color: var(--global-base-color);
+}
+
+.greedy-nav .hidden-links .masthead__menu-item.selected a {
+  color: var(--global-text-color);
+}
+
+/* Footer bar */
+.page__footer {
+  color: var(--global-footer-text-color);
+  border-top: none;
+
+  .fas,
+  .fab,
+  .far,
+  .fal,
+  .fa {
+    color: var(--global-footer-text-color);
+  }
+}
+
+/* Headings */
+.page__title,
+.archive h1,
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.archive h2,
+.archive h3 {
+  color: var(--global-heading-color);
+}
+
+.page__content h2,
+.archive > h2 {
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid var(--global-base-color);
+}
+
+/* Profile photo ring */
+.author__avatar img {
+  @include breakpoint($large) {
+    border: 2px solid var(--global-base-color);
+  }
+}

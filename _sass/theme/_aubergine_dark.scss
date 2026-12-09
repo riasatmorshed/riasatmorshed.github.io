@@ -1,0 +1,57 @@
+/* ==========================================================================
+    AUBERGINE THEME - DARK VERSION
+    ========================================================================== */
+
+/* Color codes used for the theme */
+$primary-color              : #F57C4B;
+$gray                       : #bfafba;
+$dark-gray                  : mix(#000, $gray, 40%);
+$darker-gray                : mix(#000, $gray, 60%);
+$light-gray                 : #bfafba;
+
+$background                 : #221b21;
+$background-light           : #4a3b46;
+$background-lighter         : #3a2f37;
+$text                       : #ede6eb;
+$link                       : #F57C4B;
+$link-dark                  : #FFA27A;
+$link-light                 : #E9875F;
+
+/* Color codes used for the site */
+$danger-color               : #ee5f5b;
+$info-color                 : #C34113;
+$notice-color               : #7a6f77;
+$success-color              : #62c462;
+$warning-color              : #f89406;
+
+/* Other basic settings for the template */
+$border-radius              : 4px;
+$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+html[data-theme="dark"] {
+    --global-base-color                 : #{$primary-color};
+    --global-bg-color                   : #{$background};
+    --global-footer-bg-color            : #2c001e;
+    --global-footer-text-color          : #bfafba;
+    --global-border-color               : #{$background-light};
+    --global-dark-border-color          : #5e4b59;
+    --global-code-background-color      : #fafafa;
+    --global-code-text-color            : #{$darker-gray};
+    --global-fig-caption-color          : #{$light-gray};
+    --global-heading-color              : #f6eaf2;
+    --global-link-color                 : #{$link};
+    --global-link-color-hover           : #{$link-dark};
+    --global-link-color-visited         : #{$link-light};
+    --global-masthead-bg-color          : #2c001e;
+    --global-masthead-link-color        : #f6eaf2;
+    --global-masthead-link-color-hover  : #ffffff;
+    --global-text-color                 : #{$text};
+    --global-text-color-light           : #{$light-gray};
+    --global-thead-color                : #{$background-lighter};
+}

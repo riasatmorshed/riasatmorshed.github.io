@@ -1,0 +1,52 @@
+/* ==========================================================================
+    AUBERGINE THEME - LIGHT VERSION
+    Ubuntu-inspired: aubergine header and footer, orange accents
+    ========================================================================== */
+
+/* Color codes used for the theme */
+$primary-color              : #E95420;   // Ubuntu orange
+$aubergine                  : #3B1F3A;
+$gray                       : #7a6f77;
+$dark-gray                  : #3d3540;
+$darker-gray                : #2a2229;
+$light-gray                 : #9c8f98;
+$lighter-gray               : #ede4ea;
+
+/* Color codes used for the site */
+$danger-color               : #ee5f5b;
+$info-color                 : #C34113;   // darker orange so white button text stays readable
+$notice-color               : #7a6f77;
+$success-color              : #62c462;
+$warning-color              : #f89406;
+
+/* Other basic settings for the template */
+$border-radius              : 4px;
+$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+:root {
+    --global-base-color                 : #{$primary-color};
+    --global-bg-color                   : #fff;
+    --global-footer-bg-color            : #{$aubergine};
+    --global-footer-text-color          : #d9c6d4;
+    --global-border-color               : #{$lighter-gray};
+    --global-dark-border-color          : #d9c6d4;
+    --global-code-background-color      : #faf7f9;
+    --global-code-text-color            : #{$darker-gray};
+    --global-fig-caption-color          : #{$gray};
+    --global-heading-color              : #{$aubergine};
+    --global-link-color                 : #C34113;
+    --global-link-color-hover           : #77216F;
+    --global-link-color-visited         : #A8401B;
+    --global-masthead-bg-color          : #{$aubergine};
+    --global-masthead-link-color        : #f6eaf2;
+    --global-masthead-link-color-hover  : #ffffff;
+    --global-text-color                 : #{$dark-gray};
+    --global-text-color-light           : #{$gray};
+    --global-thead-color                : #f4edf2;
+}
