@@ -27,7 +27,9 @@ redirect_from:
 
 ## Control Engineering
 
-1. **Pole Placement Controller for Landing a Reusable Rocket using Luenberger Observer with LQI Optimal Reference Trajectory**
+1. **Reusable Rocket Landing via Observer-Based LQI Output Feedback Control**
+
+   Linearized the nonlinear planar dynamics of a reusable launch vehicle into a state-space model and verified its minimal realization, controllability and observability. Designed pole-placement state feedback within thrust saturation limits, a full-order Luenberger observer, and an LQI controller that tracks a multi-segment take-off, translation and landing trajectory in MATLAB.
 
 2. **MIMO System Identification and LQR–Kalman Control**
 
