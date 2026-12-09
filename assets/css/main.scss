@@ -44,3 +44,17 @@
 {% if site.site_theme == "aubergine" %}
 @import "layout/aubergine";
 {% endif %}
+/* 2 x 2 picture grid (e.g. the Cummins solver results) */
+.img-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5em;
+  align-items: start;
+  margin: 1em 0;
+
+  figure { margin: 0; display: block; }
+  img { width: 100%; height: auto; }
+  figcaption { margin-top: 0.4em; font-size: 0.8em; }
+
+  @media (max-width: 600px) { grid-template-columns: 1fr; }
+}

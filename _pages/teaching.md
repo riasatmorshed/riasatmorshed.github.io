@@ -5,7 +5,7 @@ permalink: /teaching/
 author_profile: true
 ---
 
-1. **Scientific Python Class**
+1. **[Scientific Python Class](/teaching/scientific-python/)**
 
    I was a Teaching Assistant at BRAC University, Bangladesh, in Spring and Summer 2023, where I taught scientific Python (mostly SymPy and SciPy) to first-year engineering students as part of their applied mathematics course. Topics included differential and integral calculus and ordinary differential equations. All materials were written as Jupyter notebooks (.ipynb) as an alternative to in-person classes.
 
